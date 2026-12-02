@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:48:53Z",
+ "generated": "2026-12-02T07:46:39Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
@@ -12,21 +12,21 @@
     "newest_at_source": null,
     "newest_in_repo": "vo-254086",
     "pending": 0,
-    "repo": 494,
-    "source_in_scope": 795
+    "repo": 579,
+    "source_in_scope": 963
    },
-   "check_id": "de-transparenz-bremen-20261201T074032Z",
+   "check_id": "de-transparenz-bremen-20261202T073821Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2026-12-01T07:48:34Z",
+   "finished": "2026-12-02T07:46:20Z",
    "flags": [
     {
-     "detail": "32 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "28 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 301,
+   "gap": 384,
    "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (86 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
    "outcome": "changed",
    "published": {
@@ -39,40 +39,38 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "fachschulordnung-hauswirtschaft",
-     "fahrbv",
-     "fazuv",
-     "finanzkostv",
-     "fquotenvo-sgb-ix",
-     "funfundzwanzigste-coronaverordnung",
-     "fwlv",
-     "gesundkostv",
-     "gewasserprogramm-und-qualitatsziel-verordnung",
-     "grundschulverordnung",
-     "gyo-vo",
-     "haduv",
-     "hainfov",
-     "hebausfg",
-     "heilberg",
-     "hfov-einstufprufvo",
-     "hintg",
-     "hkostv",
-     "hyginfvo",
-     "ibg",
-     "infektionshygiene-verordnung",
-     "inkostv",
-     "inverlg",
-     "itjg",
-     "japg",
-     "kappungsgrenzen-verordnung",
-     "kapvo"
+     "kapvo-265878",
+     "kapvo-321070",
+     "kat-fortgebg",
+     "kulturgutschutzgesetzzustandigkeitsverordnung",
+     "kulturkostv",
+     "lachgas",
+     "lafamkav",
+     "landschaftsschutzvo",
+     "larmvibrationsarbschv",
+     "leg",
+     "leherfeld",
+     "lesumer-moor",
+     "liedav",
+     "lieduv",
+     "ljagdg",
+     "lrzg",
+     "lstatg",
+     "lvnv",
+     "m-a",
+     "mietenbegrenzungsverordnung",
+     "neunte-kostensatzverordnung",
+     "neunundzwanzigste-coronaverordnung",
+     "neunzehnte-coronaverordnung",
+     "nsp-bbr-v",
+     "nsp-ebr-v"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2026-12-01T07:40:32Z",
+   "started": "2026-12-02T07:38:21Z",
    "unexplained": 0,
    "verify": null
   }
