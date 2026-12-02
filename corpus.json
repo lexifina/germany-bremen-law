@@ -1,0 +1,21 @@
+{
+ "corpus": "de/bremen/acts",
+ "path": "germany/bremen/acts",
+ "acts": 681,
+ "future_branch": "zukunft",
+ "publisher": "Freie Hansestadt Bremen (Transparenzportal Bremen)",
+ "name": "Bremen",
+ "code": "DE-HB",
+ "language": "de",
+ "coverage": "681 acts, 3412 dated versions from 1945-09-19 to 2026-10-23",
+ "history": "in-force",
+ "history_from": "1945-09-19",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Freie Hansestadt Bremen (Transparenzportal Bremen).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+  "cites": "§ ?{n}([^0-9a-z]|$)"
+ }
+}
