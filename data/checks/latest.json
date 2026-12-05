@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:47:17Z",
+ "generated": "2026-12-05T07:47:15Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
@@ -12,21 +12,21 @@
     "newest_at_source": null,
     "newest_in_repo": "vo-254086",
     "pending": 0,
-    "repo": 535,
-    "source_in_scope": 846
+    "repo": 484,
+    "source_in_scope": 819
    },
-   "check_id": "de-transparenz-bremen-20261204T073857Z",
+   "check_id": "de-transparenz-bremen-20261205T073856Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2026-12-04T07:46:58Z",
+   "finished": "2026-12-05T07:46:55Z",
    "flags": [
     {
-     "detail": "27 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "26 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 311,
+   "gap": 335,
    "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (86 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
    "outcome": "changed",
    "published": {
@@ -39,36 +39,36 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "usgv-mittelweser",
-     "usgv-ochtum",
-     "usgv-wumme",
-     "uzeugng",
-     "verfassung",
-     "verfheizkostenv",
-     "vergabevo-stiftung",
-     "vermwertkostv",
-     "verordnung-uber-einigungsstellen",
-     "versetzungsordnung",
-     "versicherungsbehorden-verordnung",
-     "vierundzwanzigste-coronaverordnung",
-     "vierzehnte-coronaverordnung",
-     "vo-100872",
-     "vo-101547",
-     "vo-102194",
-     "vo-103527",
-     "vo-105006",
-     "vo-105013",
-     "vo-109661",
-     "vo-110647",
-     "vo-131793",
-     "vo-136789"
+     "vo-137034",
+     "vo-137035",
+     "vo-145972",
+     "vo-153427",
+     "vo-153874",
+     "vo-154102",
+     "vo-154260",
+     "vo-156881",
+     "vo-156908",
+     "vo-157173",
+     "vo-157249",
+     "vo-157251",
+     "vo-157252",
+     "vo-157254",
+     "vo-157701",
+     "vo-157737",
+     "vo-157741",
+     "vo-157810",
+     "vo-157920",
+     "vo-164038",
+     "vo-164255",
+     "vo-165071",
+     "vo-165613"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2026-12-04T07:38:57Z",
+   "started": "2026-12-05T07:38:56Z",
    "unexplained": 0,
    "verify": null
   }
