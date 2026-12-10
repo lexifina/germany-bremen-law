@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:41:38Z",
+ "generated": "2026-12-10T07:43:53Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
@@ -12,21 +12,21 @@
     "newest_at_source": null,
     "newest_in_repo": "vo-254086",
     "pending": 0,
-    "repo": 553,
-    "source_in_scope": 928
+    "repo": 458,
+    "source_in_scope": 840
    },
-   "check_id": "de-transparenz-bremen-20261209T173321Z",
+   "check_id": "de-transparenz-bremen-20261210T073738Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2026-12-09T17:41:19Z",
+   "finished": "2026-12-10T07:43:36Z",
    "flags": [
     {
-     "detail": "70 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "105 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 375,
+   "gap": 382,
    "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (86 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
    "outcome": "changed",
    "published": {
@@ -34,40 +34,46 @@
     "changed": [],
     "removed": []
    },
-   "requests": 159,
+   "requests": 117,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "vo-296998",
-     "vo-297006",
-     "vo-297013",
-     "vo-297016",
-     "vo-297032",
-     "vo-297034",
-     "vo-297766",
-     "vo-299749",
-     "vo-300545",
-     "vo-301867",
-     "vo-305727",
-     "vo-305929",
-     "vo-308757",
-     "vo-310346",
-     "vo-310887",
-     "vo-311058",
-     "vo-311060",
-     "vo-312590",
-     "vo-314897",
-     "vo-319186",
-     "vo-321073",
-     "vo-333526"
+     "vo-371424",
+     "vo-371845",
+     "vo-374042",
+     "vo-419876",
+     "vo-420849",
+     "vo-64003",
+     "vo-64005",
+     "vo-64011",
+     "vo-65132",
+     "vo-65177",
+     "vo-65180",
+     "vo-65193",
+     "vo-65237",
+     "vo-65354",
+     "vo-65356",
+     "vo-65375",
+     "vo-65414",
+     "vo-65516",
+     "vo-65544",
+     "vo-65687",
+     "vo-65764",
+     "vo-65797",
+     "vo-65871",
+     "vo-65878",
+     "vo-65894",
+     "vo-65907",
+     "vo-65938",
+     "vo-65941"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2026-12-09T17:33:21Z",
+   "started": "2026-12-10T07:37:38Z",
    "unexplained": 0,
    "verify": null
   }
