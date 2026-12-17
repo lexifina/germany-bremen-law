@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Transparenzportal Bremen (Freie Hansestadt Bremen) · `germany/bremen/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-16 07:45 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-17 07:51 UTC**.
 - Vorschriften hier: 681; aktuell gegenüber der Quelle: 681; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 86 der 681 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 362 (neu an der Quelle, hier noch nicht veröffentlicht: 277, von einer Prüfung zurückgehalten: 85); ohne Grund: 0.
+- Nicht veröffentlicht: 399 (neu an der Quelle, hier noch nicht veröffentlicht: 278, von einer Prüfung zurückgehalten: 121); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
