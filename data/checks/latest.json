@@ -1,78 +1,63 @@
 {
- "generated": "2026-12-17T07:52:01Z",
+ "generated": "2026-12-18T07:49:05Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "checked": 86,
+    "checked": 63,
     "current": 681,
     "gone": 0,
     "held": 681,
     "newest_at_source": null,
     "newest_in_repo": "vo-254086",
     "pending": 0,
-    "repo": 519,
-    "source_in_scope": 918
+    "repo": 526,
+    "source_in_scope": 827
    },
-   "check_id": "de-transparenz-bremen-20261217T074341Z",
+   "check_id": "de-transparenz-bremen-20261218T074127Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2026-12-17T07:51:41Z",
+   "finished": "2026-12-18T07:48:47Z",
    "flags": [
     {
-     "detail": "59 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "30 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 399,
-   "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (86 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
+   "gap": 301,
+   "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (63 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 159,
+   "requests": 136,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "vo-84066",
-     "vo-85620",
-     "vo-87401",
-     "vo-87579",
-     "vo-87601",
-     "vo-87625",
-     "vo-87627",
-     "vo-87631",
-     "vo-87667",
-     "vo-87690",
-     "vo-87747",
-     "vo-87748",
-     "vo-89124",
-     "vo-89267",
-     "vo-89274",
-     "vo-89323",
-     "vo-89394",
-     "vo-89398",
-     "vo-89743",
-     "vo-91700",
-     "vo-91736",
-     "vo-91740",
-     "vo-91741",
-     "vo-92814",
-     "vo-92815",
-     "vo-94413",
-     "vo-96772"
+     "vo-96774",
+     "vogelschutzgebiet-arsten-habenhausen",
+     "wbg",
+     "weser-hwgebv",
+     "wikostv",
+     "wkostv",
+     "wobegintvo",
+     "zensag",
+     "zuerkennungsverordnung",
+     "zweite-corona-basisschutzmasnahmenverordnung",
+     "zweiundzwanzigste-coronaverordnung",
+     "zwolfte-coronaverordnung"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2026-12-17T07:43:41Z",
+   "started": "2026-12-18T07:41:27Z",
    "unexplained": 0,
    "verify": null
   }
