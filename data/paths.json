@@ -1,0 +1,16 @@
+{
+"layout": "the folders the builder gives each act",
+"since": "2026-12-20",
+"carry": [],
+"place": [
+[
+".+",
+"\\g<0>"
+]
+],
+"paths": {
+"bremwobegbauvo-340283": "bremwobegbauvo",
+"bremwobegpersvo-268099": "bremwobegpersvo"
+},
+"note": "On 2026-12-20, 2 acts held twice (a second copy with the same files under another name) were reduced to one copy; paths maps each removed name to the copy kept, so readers find it under either name."
+}
