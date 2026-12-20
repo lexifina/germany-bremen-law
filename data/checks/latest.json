@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:45:53Z",
+ "generated": "2026-12-20T07:42:58Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
@@ -12,17 +12,17 @@
     "newest_at_source": null,
     "newest_in_repo": "vo-254086",
     "pending": 0,
-    "repo": 490,
-    "source_in_scope": 835
+    "repo": 552,
+    "source_in_scope": 897
    },
-   "check_id": "de-transparenz-bremen-20261219T073951Z",
+   "check_id": "de-transparenz-bremen-20261220T073702Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2026-12-19T07:45:34Z",
+   "finished": "2026-12-20T07:42:45Z",
    "flags": [
     {
-     "detail": "34 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "36 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
@@ -44,7 +44,7 @@
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2026-12-19T07:39:51Z",
+   "started": "2026-12-20T07:37:02Z",
    "unexplained": 0,
    "verify": null
   }
