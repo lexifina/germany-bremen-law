@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bremen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 07:42 UTC, Transparenzportal Bremen (Free Hanseatic City of Bremen): 114 addresses read; 0 added, 0 changed, 0 removed; no change; 345 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-21 07:42 UTC, Transparenzportal Bremen (Free Hanseatic City of Bremen): 117 addresses read; 0 added, 0 changed, 0 removed; no change; 329 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Transparenzportal Bremen (Free Hanseatic City of Bremen)](https://www.transparenz.bremen.de) | `<act>/` | daily | 2026-12-20 07:42 UTC | no change | watched |
+| [Transparenzportal Bremen (Free Hanseatic City of Bremen)](https://www.transparenz.bremen.de) | `<act>/` | daily | 2026-12-21 07:42 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 07:36](checks/2026-12.md#de-transparenz-bremen-20261221t073654z) | transparenz-bremen | 117 | 0 | 0 | 0 | 329 (0) | no change `publish-lag` | — |
 | [2026-12-20 07:37](checks/2026-12.md#de-transparenz-bremen-20261220t073702z) | transparenz-bremen | 114 | 0 | 0 | 0 | 345 (0) | no change `publish-lag` | — |
 | [2026-12-19 07:39](checks/2026-12.md#de-transparenz-bremen-20261219t073951z) | transparenz-bremen | 114 | 0 | 0 | 0 | 345 (0) | no change `publish-lag` | — |
 | [2026-12-18 07:41](checks/2026-12.md#de-transparenz-bremen-20261218t074127z) | transparenz-bremen | 136 | 12 | 0 | 0 | 301 (0) | changes found `publish-lag` | — |
