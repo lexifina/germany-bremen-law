@@ -6,18 +6,20 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bremen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-23 07:38 UTC, Transparenzportal Bremen (Free Hanseatic City of Bremen): 112 addresses read; 0 added, 0 changed, 0 removed; no change; 399 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-29 07:15 UTC, Transparenzportal Bremen (Free Hanseatic City of Bremen): 109 addresses read; 0 added, 0 changed, 0 removed; no change; 207 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Transparenzportal Bremen (Free Hanseatic City of Bremen)](https://www.transparenz.bremen.de) | `<act>/` | daily | 2026-12-23 07:38 UTC | no change | watched |
+| [Transparenzportal Bremen (Free Hanseatic City of Bremen)](https://www.transparenz.bremen.de) | `<act>/` | daily | 2026-12-29 07:15 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 07:09](checks/2026-12.md#de-transparenz-bremen-20261229t070951z) | transparenz-bremen | 109 | 0 | 0 | 0 | 207 (0) | no change `publish-lag` | — |
+| [2026-12-28 23:47](checks/2026-12.md#de-transparenz-bremen-20261228t234741z) | transparenz-bremen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 07:32](checks/2026-12.md#de-transparenz-bremen-20261223t073220z) | transparenz-bremen | 112 | 0 | 0 | 0 | 399 (0) | no change `publish-lag` | — |
 | [2026-12-22 07:32](checks/2026-12.md#de-transparenz-bremen-20261222t073211z) | transparenz-bremen | 116 | 0 | 0 | 0 | 326 (0) | no change `publish-lag` | — |
 | [2026-12-21 07:36](checks/2026-12.md#de-transparenz-bremen-20261221t073654z) | transparenz-bremen | 117 | 0 | 0 | 0 | 329 (0) | no change `publish-lag` | — |
@@ -43,15 +45,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-01 07:40](checks/2026-12.md#de-transparenz-bremen-20261201t074032z) | transparenz-bremen | 159 | 27 | 0 | 0 | 301 (0) | changes found `publish-lag` | — |
 | [2026-11-30 07:38](checks/2026-11.md#de-transparenz-bremen-20261130t073859z) | transparenz-bremen | 160 | 25 | 0 | 0 | 277 (0) | changes found | — |
 | [2026-11-29 07:37](checks/2026-11.md#de-transparenz-bremen-20261129t073716z) | transparenz-bremen | 160 | 23 | 0 | 0 | 321 (0) | changes found | — |
-| [2026-11-28 09:40](checks/2026-11.md#de-transparenz-bremen-20261128t094057z) | transparenz-bremen | 160 | 22 | 0 | 0 | 339 (0) | changes found | — |
-| [2026-11-28 08:02](checks/2026-11.md#de-transparenz-bremen-20261128t080249z) | transparenz-bremen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 07:02](checks/2026-11.md#de-transparenz-bremen-20261128t070249z) | transparenz-bremen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 06:46](checks/2026-11.md#de-transparenz-bremen-20261128t064601z) | transparenz-bremen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-27 07:38](checks/2026-11.md#de-transparenz-bremen-20261127t073851z) | transparenz-bremen | 160 | 23 | 0 | 0 | 377 (0) | changes found | — |
-| [2026-11-26 07:41](checks/2026-11.md#de-transparenz-bremen-20261126t074127z) | transparenz-bremen | 159 | 25 | 0 | 0 | 330 (0) | changes found | — |
-| [2026-11-25 07:38](checks/2026-11.md#de-transparenz-bremen-20261125t073802z) | transparenz-bremen | 143 | 24 | 0 | 0 | 239 (0) | changes found | — |
-| [2026-11-24 00:12](checks/2026-11.md#de-transparenz-bremen-20261124t001201z) | transparenz-bremen | 159 | 23 | 0 | 0 | 408 (0) | changes found | — |
-| [2026-11-23 21:00](checks/2026-11.md#de-transparenz-bremen-20261123t210057z) | transparenz-bremen | 154 | 0 | 0 | 0 | 353 (0) | no change | — |
 
 ## Check it yourself
 
