@@ -60,6 +60,21 @@ def paths(repo=None) -> dict[str, str]:
     return _PATHS[repo]
 
 
+def former(repo=None) -> dict[str, str]:
+    """{an act's folder before a second layout move: its folder now} from data/paths.json "former": a folder name that
+    is neither the act's id nor its folder ({} without it)."""
+    key = (repo, 'former')
+    if key not in _PATHS:
+        import json
+        p = subprocess.run(['git', 'show', 'main:data/paths.json'], cwd=repo, capture_output=True, text=True,
+                           encoding='utf-8')
+        try:
+            _PATHS[key] = (json.loads(p.stdout).get('former') or {}) if p.returncode == 0 else {}
+        except ValueError:
+            _PATHS[key] = {}
+    return _PATHS[key]
+
+
 def _sub(path: str, table: dict[str, str]) -> str:
     parts = path.split('/')
     for i in range(len(parts), 0, -1):
@@ -78,7 +93,7 @@ def to_new(path: str, repo=None) -> str:
     # (constitution -> constitution/constitution), and mapping it again would nest the folder twice.
     if any(_under(path, v) for k, v in p.items() if v != k):
         return path
-    return _sub(path, p)
+    return _sub(path, {**former(repo), **p})
 
 
 def act_id(act: str, repo=None) -> str:
@@ -87,16 +102,19 @@ def act_id(act: str, repo=None) -> str:
     if not p:
         return act
     back = {v: k for k, v in p.items()}
+    act = former(repo).get(act, act)
     return back.get(act, act)
 
 
 def variants(path: str, repo=None) -> list[str]:
-    """A path under every name its act has had: its folder now, then its id (before the layout move)."""
+    """A path under every name its act has had: its folder now, its id (before the layout move), then any folder it
+    had between two layout moves (former())."""
     p = paths(repo)
     if not p:
         return [path]
     new = to_new(path, repo)
-    return list(dict.fromkeys([new, _sub(new, {v: k for k, v in p.items()})]))
+    between = [_sub(new, {v: k}) for k, v in former(repo).items()]
+    return list(dict.fromkeys([new, _sub(new, {v: k for k, v in p.items()}), *between]))
 
 
 def history(branch: str, path: str, repo=None) -> list[tuple[str, str, str]]:
