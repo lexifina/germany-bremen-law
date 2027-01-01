@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Transparenzportal Bremen (Free Hanseatic City of Bremen) · `germany/bremen/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-31 05:12 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-01 05:12 UTC**.
 - Acts held here: 0; current at the source: 0; changed at the source since the version held here: 0; no longer at the source: 0.
-- Not published: 729 (new at the source, not published here yet: 680, held by a check: 49); with no reason: 0.
+- Not published: 769 (new at the source, not published here yet: 720, held by a check: 49); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
