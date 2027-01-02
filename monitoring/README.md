@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bremen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2027-01-01 05:12 UTC, Transparenzportal Bremen (Freie Hansestadt Bremen): 62 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 769 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
+**Letzte Prüfung:** 2027-01-02 07:19 UTC, Transparenzportal Bremen (Freie Hansestadt Bremen): 61 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 638 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Transparenzportal Bremen (Freie Hansestadt Bremen)](https://www.transparenz.bremen.de) | `<act>/` | täglich | 2027-01-01 05:12 UTC | keine Änderung | beobachtet |
+| [Transparenzportal Bremen (Freie Hansestadt Bremen)](https://www.transparenz.bremen.de) | `<act>/` | täglich | 2027-01-02 07:19 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 07:16](checks/2027-01.md#de-transparenz-bremen-20270102t071652z) | transparenz-bremen | 61 | 0 | 0 | 0 | 638 (0) | keine Änderung `publish-lag` | — |
 | [2027-01-01 05:09](checks/2027-01.md#de-transparenz-bremen-20270101t050901z) | transparenz-bremen | 62 | 0 | 0 | 0 | 769 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-31 05:09](checks/2026-12.md#de-transparenz-bremen-20261231t050914z) | transparenz-bremen | 64 | 0 | 0 | 0 | 729 (0) | keine Änderung `publish-lag` | — |
 | [2026-12-29 07:09](checks/2026-12.md#de-transparenz-bremen-20261229t070951z) | transparenz-bremen | 109 | 0 | 0 | 0 | 207 (0) | keine Änderung `publish-lag` | — |
@@ -43,7 +44,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-05 07:38](checks/2026-12.md#de-transparenz-bremen-20261205t073856z) | transparenz-bremen | 159 | 23 | 0 | 0 | 335 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-04 07:38](checks/2026-12.md#de-transparenz-bremen-20261204t073857z) | transparenz-bremen | 159 | 23 | 0 | 0 | 311 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-03 07:40](checks/2026-12.md#de-transparenz-bremen-20261203t074009z) | transparenz-bremen | 160 | 25 | 0 | 0 | 406 (0) | Änderungen gefunden `publish-lag` | — |
-| [2026-12-02 07:38](checks/2026-12.md#de-transparenz-bremen-20261202t073821z) | transparenz-bremen | 159 | 25 | 0 | 0 | 384 (0) | Änderungen gefunden `publish-lag` | — |
 
 ## Selbst prüfen
 

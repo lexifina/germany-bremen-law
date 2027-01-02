@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:12:22Z",
+ "generated": "2027-01-02T07:20:08Z",
  "latest": {
   "transparenz-bremen|germany/bremen/acts": {
    "attempt": 1,
@@ -13,20 +13,20 @@
     "newest_in_repo": null,
     "pending": 0,
     "repo": 0,
-    "source_in_scope": 769
+    "source_in_scope": 638
    },
-   "check_id": "de-transparenz-bremen-20270101T050901Z",
+   "check_id": "de-transparenz-bremen-20270102T071652Z",
    "commits": null,
    "corpus": "germany/bremen/acts",
    "error": null,
-   "finished": "2027-01-01T05:12:07Z",
+   "finished": "2027-01-02T07:19:55Z",
    "flags": [
     {
-     "detail": "78 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "58 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 769,
+   "gap": 638,
    "note": "the Transparenzportal Bremen: each held act's page and its list of Fassungen, a thirtieth of the held acts a day (0 pages read; each act within 30 days; the first cycle reads more); a Fassung the repository does not hold, valid from after the build (2026-10-30) or new since the last read, is a new version; the portal's list searched for Gesetz and for Verordnung (50 a page), the entries the builder took, matched to the acts here by title (inferred: the list gives no address of the act)",
    "outcome": "no-change",
    "published": {
@@ -34,7 +34,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 62,
+   "requests": 61,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,7 +44,7 @@
    },
    "snapshot": null,
    "source": "transparenz-bremen",
-   "started": "2027-01-01T05:09:01Z",
+   "started": "2027-01-02T07:16:52Z",
    "unexplained": 0,
    "verify": null
   }
